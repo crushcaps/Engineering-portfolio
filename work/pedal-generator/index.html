@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Portable Pedal-Powered Generator (P3G) — Cory Tillman</title>
+  <meta name="description" content="A 46-pound folding backpack pedal generator that fully charges a 12-volt battery in 20 minutes of pedaling and then runs a 3-watt LED for 2 hours 35 minutes.">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="/fonts/IBMPlexSans-Regular.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/fonts/IBMPlexSerif-Medium.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/src/styles.css">
+  <script type="module" src="/src/site.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-row">
+      <a class="brand" href="/">Cory Tillman</a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      <nav id="site-nav" class="site-nav" aria-label="Primary">
+        <a href="/#projects">Projects</a>
+        <a href="/#experience">Experience</a>
+        <a href="/docs/Cory_Tillman_Resume_2026.pdf">Resume</a>
+        <a href="mailto:coryjtillman@gmail.com">Contact</a>
+      </nav>
+    </div>
+  </header>
+  
+  <main id="main" class="case">
+    <div class="wrap">
+      <p class="crumb"><a href="/#projects">Projects</a> <span>/</span> 01</p>
+      <header class="case-hero">
+        <p class="eyebrow"><span>01</span> Academic</p>
+        <h1>Portable Pedal-Powered Generator (P3G)</h1>
+        <p class="dek">A 46-pound folding backpack pedal generator that fully charges a 12-volt battery in 20 minutes of pedaling and then runs a 3-watt LED for 2 hours 35 minutes.</p>
+        <p class="case-meta">Tennessee Technological University · ME 4420 Senior Design · Fall 2018</p>
+        <div class="hero-actions">
+          <a class="button" href="/docs/01-pedal-powered-generator.pdf">Download PDF</a>
+          <a class="button button-ghost" href="/#projects">All projects</a>
+        </div>
+      </header>
+
+      <figure class="case-lead">
+        <button type="button" class="shot-button" data-gallery-index="0" aria-label="Open lead image">
+          <img src="/images/peg/01-backpack.webp" alt="Cory Tillman carrying the P3G in backpack mode">
+        </button>
+        <figcaption>Carrying the P3G in backpack mode.</figcaption>
+      </figure>
+
+      <div class="case-layout">
+        <div class="case-copy">
+          
+      <section class="prose-block">
+        <h2>Problem</h2>
+        <p>After vehicles could no longer get through the jungle, teammate Kurt Denton hiked about 20 miles into a community near Tena, Ecuador, that had no electricity. Existing human-powered generators were mostly tiring hand cranks, compact units that needed a separate pedestal, or seated bicycle-style machines that were not very portable, so our team designed a seated pedal generator that could still be carried in as a backpack.</p>
+      </section>
+      <section class="prose-block">
+        <h2>Constraints and requirements</h2>
+        <p>Targets were a 50 lb weight cap, collapsed and extended sizes of 50 × 18 × 18 in and 60 × 18 × 40 in, a 12-volt battery charge (14-volt maximum in the constraints table), parts cost of $500 or less, 15 parts, a five-year life, 110°F and 100% humidity, and a 300 lb rider — plus comfort, maintainability, and little or no training.</p>
+      </section>
+      <section class="prose-block">
+        <h2>My role</h2>
+        <p>Seven-person team: Joshua Ignace, Kurt Denton, Ben Suggs, Téa Phillips, Matt Tinker, Olivia Bookout, and me. I led project and concept selection and owned the electronics and power-generation side, while contributing across the build. The responsibility table lists me as primary on deciding the project and design alternatives, secondary on selecting the final design (primary: Ben Suggs), and primary on creating the generator in the second semester (secondary: Kurt Denton). Design analysis was assigned to Matt Tinker and Joshua Ignace; testing to Matt Tinker and Kurt Denton.</p>
+      </section>
+      <section class="prose-block">
+        <h2>Design and engineering work</h2>
+        <p>A weighted Pugh chart (weight, manufacturability, cost, maintenance, compactness) scored Design 3 — a purchased alternator, backpack-frame mount, and lighter, stiffer chassis — at 3.75, ahead of Design 1 (3.6) and Design 2 (3.15). Designs 1 and 2 used a handmade alternator (magnets in a resin disc, surrounded by coils); Design 2 turned the drivetrain horizontal.</p><p>The frame is 80/20 aluminum extrusion with folding legs, an adjustable seat, and an external backpack frame, using pedals, sprockets, chain, and a tensioner from a salvaged bicycle. After a first alternator needed impractically high revolutions per minute, the team switched to a geared-up unit and welded a bicycle sprocket to its shaft. A buck-boost converter feeds a removable 7 amp-hour lithium battery at 12 volts, under a lid modeled in SolidWorks and 3-D printed. Handles (plasti-dip and paracord) and rubber feet were added after the build came in under weight.</p><p>Inspire analysis for a 300 lb rider showed the front crossbar was marginal without reinforcement (factor of safety 2.5; shear stress 7,792 psi). Steel cables raised the factor of safety to 9.8, cut shear stress to 2,021 psi, and increased capacity from about 150 lb to 300 lb. The pedal-support shaft governed at a factor of safety of 4.1 (4,924 psi); the legs with cables were at 9.5. Shop issues included chain alignment, the sprocket weld, front-crossbar torsion, and battery charging.</p>
+      </section>
+      <section class="prose-block">
+        <h2>Results</h2>
+        <p>The built machine weighs 46 lb, measures 72 × 18 × 32 in extended and 46 × 18 × 20 in collapsed (a little longer and taller than targeted), and has 38 parts versus the 15-part estimate. Out-of-pocket parts cost was $204.54 because many items were donated or salvaged; estimated purchased-parts cost was $662.56, above the $500 target. A fully burdened total with student labor and overhead was $8,762.56. Twenty minutes of pedaling at 65 rpm fully charged the battery, then a 3-watt LED ran for 2 hours 35 minutes, with the charge controller cutting off at 10.05 volts.</p>
+      </section>
+      <section class="prose-block">
+        <h2>Takeaways</h2>
+        <p>The finished machine is more function than form — we ran out of time. With what I know now, I would make energy generation more efficient. The team also noted that overall size, a backpack center of gravity that sits off-center and makes the wearer lean forward, and a chassis that still relies on the cables for stability would be the first things to improve if we continued.</p>
+      </section>
+        </div>
+        <aside class="case-aside">
+          <p class="kicker">Skills and tools</p>
+          <ul class="tags"><li>Concept selection (Pugh chart)</li><li>Electromechanical integration</li><li>CAD and detail drawings</li><li>Finite element load analysis</li><li>Design for manufacturability</li><li>Prototyping and machining</li><li>Instrumented testing</li></ul>
+          <a class="button button-block" href="/docs/01-pedal-powered-generator.pdf">Download case study PDF</a>
+        </aside>
+      </div>
+
+      <section class="gallery-block">
+        <div class="section-head">
+          <div>
+            <p class="kicker">Gallery</p>
+            <h2>Renders, drawings, and photos</h2>
+          </div>
+          <p class="section-note">Select an image to open it larger.</p>
+        </div>
+        <div class="gallery" data-gallery>
+          
+      <figure class="shot">
+        <button type="button" class="shot-button" data-gallery-index="0" aria-label="Open image: Carrying the P3G in backpack mode.">
+          <img src="/images/peg/01-backpack.webp" alt="Cory Tillman carrying the P3G in backpack mode" loading="lazy">
+        </button>
+        <figcaption>Carrying the P3G in backpack mode.</figcaption>
+      </figure>
+      <figure class="shot">
+        <button type="button" class="shot-button" data-gallery-index="1" aria-label="Open image: Finished P3G in the operating (extended) position, with the backpack frame behind the seat.">
+          <img src="/images/peg/02-extended.webp" alt="Finished P3G in the extended operating position" loading="lazy">
+        </button>
+        <figcaption>Finished P3G in the operating (extended) position, with the backpack frame behind the seat.</figcaption>
+      </figure>
+      <figure class="shot">
+        <button type="button" class="shot-button" data-gallery-index="2" aria-label="Open image: Computer-aided design isometric of the final assembly.">
+          <img src="/images/peg/03-cad-iso.webp" alt="CAD isometric of the final P3G assembly" loading="lazy">
+        </button>
+        <figcaption>Computer-aided design isometric of the final assembly.</figcaption>
+      </figure>
+      <figure class="shot">
+        <button type="button" class="shot-button" data-gallery-index="3" aria-label="Open image: CAD side view of the chain drive, seat, and backpack frame.">
+          <img src="/images/peg/04-cad-side.webp" alt="CAD side view of the P3G" loading="lazy">
+        </button>
+        <figcaption>CAD side view of the chain drive, seat, and backpack frame.</figcaption>
+      </figure>
+      <figure class="shot">
+        <button type="button" class="shot-button" data-gallery-index="4" aria-label="Open image: CAD view of the chain drive and gearing.">
+          <img src="/images/peg/05-chain-drive.webp" alt="CAD close-up of the P3G chain drive and gearing" loading="lazy">
+        </button>
+        <figcaption>CAD view of the chain drive and gearing.</figcaption>
+      </figure>
+      <figure class="shot">
+        <button type="button" class="shot-button" data-gallery-index="5" aria-label="Open image: Front crossbar without cables: factor of safety 2.5. The plot minimum is 2.515.">
+          <img src="/images/peg/06-fos-without-cables.webp" alt="Inspire factor-of-safety plot of the front crossbar without cables" loading="lazy">
+        </button>
+        <figcaption>Front crossbar without cables: factor of safety 2.5. The plot minimum is 2.515.</figcaption>
+      </figure>
+      <figure class="shot">
+        <button type="button" class="shot-button" data-gallery-index="6" aria-label="Open image: Front crossbar with stabilizing cables: factor of safety 9.8. The plot minimum is 9.793.">
+          <img src="/images/peg/07-fos-with-cables.webp" alt="Inspire factor-of-safety plot of the front crossbar with stabilizing cables" loading="lazy">
+        </button>
+        <figcaption>Front crossbar with stabilizing cables: factor of safety 9.8. The plot minimum is 9.793.</figcaption>
+      </figure>
+      <figure class="shot">
+        <button type="button" class="shot-button" data-gallery-index="7" aria-label="Open image: Pedal-support shaft, the governing case, at a factor of safety of 4.1. The plot minimum is 4.102.">
+          <img src="/images/peg/08-fos-pedal-shaft.webp" alt="Inspire factor-of-safety plot of the pedal-support shaft" loading="lazy">
+        </button>
+        <figcaption>Pedal-support shaft, the governing case, at a factor of safety of 4.1. The plot minimum is 4.102.</figcaption>
+      </figure>
+      <figure class="shot">
+        <button type="button" class="shot-button" data-gallery-index="8" aria-label="Open image: Combined charge and discharge test: 20 minutes of pedaling and roughly 2 hours 35 minutes of 3-watt LED runtime.">
+          <img src="/images/peg/09-charge-discharge.webp" alt="Charge and discharge test plot for the 3-watt LED" loading="lazy">
+        </button>
+        <figcaption>Combined charge and discharge test: 20 minutes of pedaling and roughly 2 hours 35 minutes of 3-watt LED runtime.</figcaption>
+      </figure>
+      <figure class="shot">
+        <button type="button" class="shot-button" data-gallery-index="9" aria-label="Open image: Frame build: marking 80/20 aluminum extrusion.">
+          <img src="/images/peg/10-frame-build.webp" alt="Marking aluminum extrusion during the P3G frame build" loading="lazy">
+        </button>
+        <figcaption>Frame build: marking 80/20 aluminum extrusion.</figcaption>
+      </figure>
+      <figure class="shot">
+        <button type="button" class="shot-button" data-gallery-index="10" aria-label="Open image: Shop assembly of the drivetrain.">
+          <img src="/images/peg/11-shop-assembly.webp" alt="Shop assembly of the P3G drivetrain" loading="lazy">
+        </button>
+        <figcaption>Shop assembly of the drivetrain.</figcaption>
+      </figure>
+        </div>
+      </section>
+
+      <nav class="pager" aria-label="Project navigation">
+        <span></span>
+        <a class="next" href="/work/rc-catapult/index.html"><span>Next</span>Remote-Control Catapult</a>
+      </nav>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap footer-row">
+      <p>Cory Tillman · Mechanical Design Engineer</p>
+      <p>
+        <a href="mailto:coryjtillman@gmail.com">coryjtillman@gmail.com</a>
+        · <a href="tel:+19312529384">931-252-9384</a>
+        · <a href="https://www.linkedin.com/in/cory-tillman-78937b101">LinkedIn</a>
+      </p>
+    </div>
+  </footer>
+  <div class="lightbox" hidden>
+    <div class="lightbox-bar">
+      <p class="lightbox-caption"></p>
+      <button type="button" class="lightbox-close">Close</button>
+    </div>
+    <button type="button" class="lightbox-nav prev" aria-label="Previous image">‹</button>
+    <img class="lightbox-image" alt="">
+    <button type="button" class="lightbox-nav next" aria-label="Next image">›</button>
+  </div>
+</body>
+</html>

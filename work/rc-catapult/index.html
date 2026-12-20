@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>RC Catapult — Cory Tillman</title>
+  <meta name="description" content="A servo-driven catapult toy, controlled with a wired joystick and designed under a 15-cubic-inch 3-D-print limit, with printed arms and a printed hinge pin later replaced by aluminum after they failed in service.">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="/fonts/IBMPlexSans-Regular.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/fonts/IBMPlexSerif-Medium.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/src/styles.css">
+  <script type="module" src="/src/site.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-row">
+      <a class="brand" href="/">Cory Tillman</a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      <nav id="site-nav" class="site-nav" aria-label="Primary">
+        <a href="/#projects">Projects</a>
+        <a href="/#experience">Experience</a>
+        <a href="/docs/Cory_Tillman_Resume_2026.pdf">Resume</a>
+        <a href="mailto:coryjtillman@gmail.com">Contact</a>
+      </nav>
+    </div>
+  </header>
+  
+  <main id="main" class="case">
+    <div class="wrap">
+      <p class="crumb"><a href="/#projects">Projects</a> <span>/</span> 02</p>
+      <header class="case-hero">
+        <p class="eyebrow"><span>02</span> Academic</p>
+        <h1>RC Catapult</h1>
+        <p class="dek">A servo-driven catapult toy, controlled with a wired joystick and designed under a 15-cubic-inch 3-D-print limit, with printed arms and a printed hinge pin later replaced by aluminum after they failed in service.</p>
+        <p class="case-meta">Tennessee Technological University · ME 4450 Design for Manufacturability · Spring 2018</p>
+        <div class="hero-actions">
+          <a class="button" href="/docs/02-rc-catapult.pdf">Download PDF</a>
+          <a class="button button-ghost" href="/#projects">All projects</a>
+        </div>
+      </header>
+
+      <figure class="case-lead">
+        <button type="button" class="shot-button" data-gallery-index="0" aria-label="Open lead image">
+          <img src="/images/catapult/01-finished.webp" alt="Finished catapult prototype">
+        </button>
+        <figcaption>Finished prototype with aluminum pillars, acrylic base, and wired joystick.</figcaption>
+      </figure>
+
+      <div class="case-layout">
+        <div class="case-copy">
+          
+      <section class="prose-block">
+        <h2>Problem</h2>
+        <p>The course challenge was to design and build a working prototype of a new toy, as a team, using advanced computer-aided design and rapid prototyping. We aimed at children age 5 and up, against competing toys priced at $20–$35, and wanted a catapult that was unique in how the projectile is loaded. An early concept added a rotating base so the toy could fire at different angles; we later dropped that idea.</p>
+      </section>
+      <section class="prose-block">
+        <h2>Constraints and requirements</h2>
+        <p>Printed parts were limited to 15 cubic inches, all parts had to pack into a 10 × 10 × 3 in volume, and non-purchased parts had to play a significant role in the motion. Powered motion was preferred, though human-generated motion was allowed. The team also had to deliver a SolidWorks model of every part, assembled, with a realistic appearance, and to simulate the motion with a SolidWorks animation.</p>
+      </section>
+      <section class="prose-block">
+        <h2>My role</h2>
+        <p>Three-person team: Brian Ochoa, Jacob Jurkiewicz, and me. I owned the Arduino and servo controls — the electronics and programming — and collaborated on assembly. Brian did the computer-aided design and also collaborated on assembly. Jacob mainly collaborated on assembly.</p>
+      </section>
+      <section class="prose-block">
+        <h2>Design and engineering work</h2>
+        <p>The early proposal, titled Bluetooth Controlled Catapult, used four motors: a trigger servo to hold and release the throwing arm, two servos to rotate the pillars and tension elastic bands, and a fourth motor under the base to yaw the assembly. We dropped the rotating-base concept, along with Bluetooth control. The built unit is stationary, with a wired joystick. A later concept kept the trigger and pillar servos, added two buttons to change the trigger direction by about 90 degrees, and used the joystick to rotate the pin axle so the arms could swing 45 degrees. The finished hardware is a fixed ¼-inch acrylic base from the Mechanical Engineering Brown Shop on four 2-inch aluminum T-frame extrusion legs.</p><p>To stay inside the print-volume limit, we 3-D printed the throwing arm, two catapult arms, and a mid-link in polylactic acid (PLA) on a Raise N2, using fused deposition modeling at 15% infill, three shells, a base raft, and ceiling support. The acrylic base was obtained free from the shop rather than printed. Body hardware also included five ¼-inch by ½-inch socket-head screws, four ¼-inch by ¾-inch socket-head screws and washers, four cotter pins, and a ¼-inch aluminum rod or pin.</p><p>Design-for-manufacturability changes followed shop and print issues. A printed revolute joint stopped at 45 degrees and had to be filed to 0 degrees — rotating features need a rounded radius. The printed hinge pin failed in torsional shear by brittle fracture and was replaced with an Aluminum 6061 pin. The printed catapult arms also lacked the required strength, so the team made the arms from aluminum. Other lessons: expect to print the same part more than once, order parts early, and that press fits can need adhesive under heavy torque. The Raise N2 was more reliable than a MakerBot for this work.</p>
+      </section>
+      <section class="prose-block">
+        <h2>Results</h2>
+        <p>The prototype launches a projectile with a servo-held throwing arm and elastic bands. The user tensions the pillars with the wired joystick, then releases the trigger servo to fire. Shots were consistent in testing. We did take measurements, but we did not record the results, so no range or accuracy numbers are included. Purchased parts were estimated at $37, down from the early proposal’s $50–$60, helped by the free acrylic base. The final bill of materials lists two Qunqi MG996R arm servos at $11, a matching trigger servo at $11, and a $10 kit for a Proshield board, breadboard, and jumper wires, plus the 3-D-printed throwing arm, arms, and mid-link from the Maker Space.</p>
+      </section>
+      <section class="prose-block">
+        <h2>Takeaways</h2>
+        <p>The finished toy is more function than form — we ran out of time. I would also improve the rubber-band launch and retraction method. We improvised that system, and I would want more time to test other options. The printed hinge pin and catapult arms already pointed the same way: they failed in service and we replaced them with aluminum, and a printed revolute joint had to be filed from 45 degrees down to 0 degrees.</p>
+      </section>
+        </div>
+        <aside class="case-aside">
+          <p class="kicker">Skills and tools</p>
+          <ul class="tags"><li>Arduino servo control</li><li>Design for manufacturability</li><li>Concept selection</li><li>Assembly</li><li>Material substitution after failure</li><li>Machining</li></ul>
+          <a class="button button-block" href="/docs/02-rc-catapult.pdf">Download case study PDF</a>
+        </aside>
+      </div>
+
+      <section class="gallery-block">
+        <div class="section-head">
+          <div>
+            <p class="kicker">Gallery</p>
+            <h2>Renders, drawings, and photos</h2>
+          </div>
+          <p class="section-note">Select an image to open it larger.</p>
+        </div>
+        <div class="gallery" data-gallery>
+          
+      <figure class="shot">
+        <button type="button" class="shot-button" data-gallery-index="0" aria-label="Open image: Finished prototype with aluminum pillars, acrylic base, and wired joystick.">
+          <img src="/images/catapult/01-finished.webp" alt="Finished catapult prototype" loading="lazy">
+        </button>
+        <figcaption>Finished prototype with aluminum pillars, acrylic base, and wired joystick.</figcaption>
+      </figure>
+      <figure class="shot">
+        <button type="button" class="shot-button" data-gallery-index="1" aria-label="Open image: Early rotating-base concept in CAD, dropped for the final build.">
+          <img src="/images/catapult/02-rotating-concept.webp" alt="CAD of the early rotating-base catapult concept" loading="lazy">
+        </button>
+        <figcaption>Early rotating-base concept in CAD, dropped for the final build.</figcaption>
+      </figure>
+      <figure class="shot">
+        <button type="button" class="shot-button" data-gallery-index="2" aria-label="Open image: SolidWorks model of the later, stationary-base design.">
+          <img src="/images/catapult/03-stationary-cad.webp" alt="SolidWorks model of the stationary-base catapult" loading="lazy">
+        </button>
+        <figcaption>SolidWorks model of the later, stationary-base design.</figcaption>
+      </figure>
+      <figure class="shot">
+        <button type="button" class="shot-button" data-gallery-index="3" aria-label="Open image: Shop prototype with 3-D-printed arms, before the switch to aluminum.">
+          <img src="/images/catapult/04-printed-arms.webp" alt="Shop prototype with 3-D-printed catapult arms" loading="lazy">
+        </button>
+        <figcaption>Shop prototype with 3-D-printed arms, before the switch to aluminum.</figcaption>
+      </figure>
+        </div>
+      </section>
+
+      <nav class="pager" aria-label="Project navigation">
+        <a href="/work/pedal-generator/index.html"><span>Previous</span>Pedal Electric Generator</a>
+        <a class="next" href="/work/scara-robot/index.html"><span>Next</span>SCARA Robot</a>
+      </nav>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap footer-row">
+      <p>Cory Tillman · Mechanical Design Engineer</p>
+      <p>
+        <a href="mailto:coryjtillman@gmail.com">coryjtillman@gmail.com</a>
+        · <a href="tel:+19312529384">931-252-9384</a>
+        · <a href="https://www.linkedin.com/in/cory-tillman-78937b101">LinkedIn</a>
+      </p>
+    </div>
+  </footer>
+  <div class="lightbox" hidden>
+    <div class="lightbox-bar">
+      <p class="lightbox-caption"></p>
+      <button type="button" class="lightbox-close">Close</button>
+    </div>
+    <button type="button" class="lightbox-nav prev" aria-label="Previous image">‹</button>
+    <img class="lightbox-image" alt="">
+    <button type="button" class="lightbox-nav next" aria-label="Next image">›</button>
+  </div>
+</body>
+</html>

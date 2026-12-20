@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Table Lamp Shade Study — Cory Tillman</title>
+  <meta name="description" content="A six-person CFD study of table-lamp shade shapes in ANSYS Fluent, compared against a 474 K baseline on temperature, material, and cost. My two balsa-wood shades were a taper (Design 7) and a taller waisted form (Design 8).">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="/fonts/IBMPlexSans-Regular.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/fonts/IBMPlexSerif-Medium.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/src/styles.css">
+  <script type="module" src="/src/site.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-row">
+      <a class="brand" href="/">Cory Tillman</a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      <nav id="site-nav" class="site-nav" aria-label="Primary">
+        <a href="/#projects">Projects</a>
+        <a href="/#experience">Experience</a>
+        <a href="/docs/Cory_Tillman_Resume_2026.pdf">Resume</a>
+        <a href="mailto:coryjtillman@gmail.com">Contact</a>
+      </nav>
+    </div>
+  </header>
+  
+  <main id="main" class="case">
+    <div class="wrap">
+      <p class="crumb"><a href="/#projects">Projects</a> <span>/</span> 04</p>
+      <header class="case-hero">
+        <p class="eyebrow"><span>04</span> Academic</p>
+        <h1>Table Lamp Shade Study</h1>
+        <p class="dek">A six-person CFD study of table-lamp shade shapes in ANSYS Fluent, compared against a 474 K baseline on temperature, material, and cost. My two balsa-wood shades were a taper (Design 7) and a taller waisted form (Design 8).</p>
+        <p class="case-meta">Tennessee Technological University · ME 4720 Thermal Design · Fall 2018</p>
+        <div class="hero-actions">
+          <a class="button" href="/docs/04-thermal-shade-study.pdf">Download PDF</a>
+          <a class="button button-ghost" href="/#projects">All projects</a>
+        </div>
+      </header>
+
+      <figure class="case-lead">
+        <button type="button" class="shot-button" data-gallery-index="0" aria-label="Open lead image">
+          <img src="/images/thermal/01-design8-temp.webp" alt="Design 8 static-temperature contour">
+        </button>
+        <figcaption>Design 8 static-temperature contour. The legend maximum is 4.51×10² K (451 K).</figcaption>
+      </figure>
+
+      <div class="case-layout">
+        <div class="case-copy">
+          
+      <section class="prose-block">
+        <h2>Problem</h2>
+        <p>The final project, titled “Table Lamp Shade Design” on the team’s slides, was to design a shade for a table lamp and evaluate it in ANSYS Fluent. We compared shade designs for lower temperature, material, and cost against a 474 K baseline.</p>
+      </section>
+      <section class="prose-block">
+        <h2>Constraints and requirements</h2>
+        <p>The slides do not include a formal requirements list or a scoring rubric. For each design, the team reported material, an estimated material cost, and a temperature, with temperature drop measured from a 474 K baseline (stated on Jason Stewart’s Design 9 and Design 10 slides and implied by the conclusion’s 30 K drop to 444 K). The conclusion also reports a velocity for the winning design. Radiation was turned off in the baseline Fluent model; heat transfer was on.</p>
+      </section>
+      <section class="prose-block">
+        <h2>My role</h2>
+        <p>Six-person Team 9: Jason Stewart, Jordan Summers, Wesley Thomas, Andy Tatum, Joshua Ignace, and me. Each of us modeled and ran two shade designs. Designs 7 and 8 are under my name: I modeled those geometries, meshed them, and ran the Fluent cases shown on those slides. Andy Tatum is listed on Designs 1 and 2, Wesley Thomas on Designs 5 and 6, and Jason Stewart on Designs 9 and 10. Designs 3 and 4 are not labeled with a name; the conclusion names Jordan Summers as the person with the best design, and the figures on the conclusion slide are the Design 3 model, so those two designs are presented here as his.</p>
+      </section>
+      <section class="prose-block">
+        <h2>Design and engineering work</h2>
+        <p>The team started from a shared three-dimensional lamp-and-shade model in a surrounding air box and solved it in ANSYS Fluent 19.1.0. The baseline Fluent case is three-dimensional, pressure-based, laminar, and steady, using the SIMPLE scheme with second-order upwind discretization. Heat transfer was enabled; radiation was none. The bulb cell zone is copper with a constant volumetric energy source of 360,000 W/m³. The shade cell zone uses Fluent’s built-in wood solid (density 700 kg/m³, specific heat 2,310 J/kg·K, thermal conductivity 0.173 W/m·K). Air in the box is treated as an ideal gas. The team reported a baseline temperature of 474 K.</p><p>My Design 7 is a tapered, open shade around the bulb, specified as balsa wood, 1 cm thick, with a surface area of 378 cm² (about 0.41 ft²) and a material cost of $2.88 from www.specializedbalsa.com. My Design 8 is a taller waisted, or hourglass, shade, also balsa wood and 1 cm thick, with a surface area of 701 cm² (about 0.76 ft²) and a material cost of $5.31 from the same source. For each design I generated a mesh, monitored residuals, and plotted static-temperature contours and velocity-magnitude vectors.</p>
+      </section>
+      <section class="prose-block">
+        <h2>Results</h2>
+        <p>The team’s conclusion names Jordan Summers as having the best design: a balsa-wood shade costing $10, with a reported temperature of 444 K (a 30 K drop from the 474 K baseline) and a velocity of 0.603 m/s. The model shown there is a tall open cylinder around the bulb; those figures also appear on the Design 3 slides. That design was the coolest the team reported.</p><p>The static-temperature contour legends on my result slides top out at 465 K for Design 7 and 451 K for Design 8, 9 K and 23 K below the 474 K baseline. The velocity-magnitude legends on those same slides reach 0.731 m/s (Design 7) and 0.816 m/s (Design 8). Both of my contour maxima are above the 444 K reported for the winning design.</p>
+      </section>
+      <section class="prose-block">
+        <h2>Takeaways</h2>
+        <p>Jordan’s tall open cylinder reached the lowest temperature, but I do not think the design is practical. It uses too much material, so the cost is high, and it does not look good. Next time I would weigh thermal performance against material cost and aesthetics, not temperature drop alone.</p>
+      </section>
+        </div>
+        <aside class="case-aside">
+          <p class="kicker">Skills and tools</p>
+          <ul class="tags"><li>ANSYS Fluent CFD</li><li>Conjugate heat transfer</li><li>Meshing</li><li>Residual monitoring</li><li>3D CAD shade concepts</li><li>Material and cost comparison</li></ul>
+          <a class="button button-block" href="/docs/04-thermal-shade-study.pdf">Download case study PDF</a>
+        </aside>
+      </div>
+
+      <section class="gallery-block">
+        <div class="section-head">
+          <div>
+            <p class="kicker">Gallery</p>
+            <h2>Renders, drawings, and photos</h2>
+          </div>
+          <p class="section-note">Select an image to open it larger.</p>
+        </div>
+        <div class="gallery" data-gallery>
+          
+      <figure class="shot">
+        <button type="button" class="shot-button" data-gallery-index="0" aria-label="Open image: Design 8 static-temperature contour. The legend maximum is 4.51×10² K (451 K).">
+          <img src="/images/thermal/01-design8-temp.webp" alt="Design 8 static-temperature contour" loading="lazy">
+        </button>
+        <figcaption>Design 8 static-temperature contour. The legend maximum is 4.51×10² K (451 K).</figcaption>
+      </figure>
+      <figure class="shot">
+        <button type="button" class="shot-button" data-gallery-index="1" aria-label="Open image: Design 7, the tapered balsa shade: 378 cm², 1 cm thick, material cost $2.88.">
+          <img src="/images/thermal/02-design7-cad.webp" alt="CAD model of Design 7, the tapered balsa shade" loading="lazy">
+        </button>
+        <figcaption>Design 7, the tapered balsa shade: 378 cm², 1 cm thick, material cost $2.88.</figcaption>
+      </figure>
+      <figure class="shot">
+        <button type="button" class="shot-button" data-gallery-index="2" aria-label="Open image: Design 8, the waisted balsa shade: 701 cm², 1 cm thick, material cost $5.31.">
+          <img src="/images/thermal/03-design8-cad.webp" alt="CAD model of Design 8, the waisted balsa shade" loading="lazy">
+        </button>
+        <figcaption>Design 8, the waisted balsa shade: 701 cm², 1 cm thick, material cost $5.31.</figcaption>
+      </figure>
+      <figure class="shot">
+        <button type="button" class="shot-button" data-gallery-index="3" aria-label="Open image: Design 8 mesh, refined around the shade and the bulb.">
+          <img src="/images/thermal/04-design8-mesh.webp" alt="Design 8 mesh refined around the shade and bulb" loading="lazy">
+        </button>
+        <figcaption>Design 8 mesh, refined around the shade and the bulb.</figcaption>
+      </figure>
+      <figure class="shot">
+        <button type="button" class="shot-button" data-gallery-index="4" aria-label="Open image: Design 8 velocity-magnitude vectors. The legend maximum is 0.816 m/s.">
+          <img src="/images/thermal/05-design8-velocity.webp" alt="Design 8 velocity-magnitude vectors" loading="lazy">
+        </button>
+        <figcaption>Design 8 velocity-magnitude vectors. The legend maximum is 0.816 m/s.</figcaption>
+      </figure>
+      <figure class="shot">
+        <button type="button" class="shot-button" data-gallery-index="5" aria-label="Open image: Design 7 static-temperature contour. The legend maximum is 4.65×10² K (465 K).">
+          <img src="/images/thermal/06-design7-temp.webp" alt="Design 7 static-temperature contour" loading="lazy">
+        </button>
+        <figcaption>Design 7 static-temperature contour. The legend maximum is 4.65×10² K (465 K).</figcaption>
+      </figure>
+      <figure class="shot">
+        <button type="button" class="shot-button" data-gallery-index="6" aria-label="Open image: Design 7 mesh.">
+          <img src="/images/thermal/07-design7-mesh.webp" alt="Design 7 mesh" loading="lazy">
+        </button>
+        <figcaption>Design 7 mesh.</figcaption>
+      </figure>
+      <figure class="shot">
+        <button type="button" class="shot-button" data-gallery-index="7" aria-label="Open image: Design 7 velocity-magnitude vectors. The legend maximum is 0.731 m/s.">
+          <img src="/images/thermal/08-design7-velocity.webp" alt="Design 7 velocity-magnitude vectors" loading="lazy">
+        </button>
+        <figcaption>Design 7 velocity-magnitude vectors. The legend maximum is 0.731 m/s.</figcaption>
+      </figure>
+      <figure class="shot">
+        <button type="button" class="shot-button" data-gallery-index="8" aria-label="Open image: Baseline temperature contour for the shared lamp-and-shade model.">
+          <img src="/images/thermal/09-baseline-temp.webp" alt="Baseline temperature contour" loading="lazy">
+        </button>
+        <figcaption>Baseline temperature contour for the shared lamp-and-shade model.</figcaption>
+      </figure>
+      <figure class="shot">
+        <button type="button" class="shot-button" data-gallery-index="9" aria-label="Open image: Baseline mesh.">
+          <img src="/images/thermal/10-baseline-mesh.webp" alt="Baseline mesh" loading="lazy">
+        </button>
+        <figcaption>Baseline mesh.</figcaption>
+      </figure>
+        </div>
+      </section>
+
+      <nav class="pager" aria-label="Project navigation">
+        <a href="/work/scara-robot/index.html"><span>Previous</span>SCARA Robot</a>
+        <a class="next" href="/work/door-jam/index.html"><span>Next</span>Door Jam</a>
+      </nav>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap footer-row">
+      <p>Cory Tillman · Mechanical Design Engineer</p>
+      <p>
+        <a href="mailto:coryjtillman@gmail.com">coryjtillman@gmail.com</a>
+        · <a href="tel:+19312529384">931-252-9384</a>
+        · <a href="https://www.linkedin.com/in/cory-tillman-78937b101">LinkedIn</a>
+      </p>
+    </div>
+  </footer>
+  <div class="lightbox" hidden>
+    <div class="lightbox-bar">
+      <p class="lightbox-caption"></p>
+      <button type="button" class="lightbox-close">Close</button>
+    </div>
+    <button type="button" class="lightbox-nav prev" aria-label="Previous image">‹</button>
+    <img class="lightbox-image" alt="">
+    <button type="button" class="lightbox-nav next" aria-label="Next image">›</button>
+  </div>
+</body>
+</html>

@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SCARA Robot Kinematics — Cory Tillman</title>
+  <meta name="description" content="A four-degree-of-freedom SCARA modeled in MATLAB: forward kinematics for a scripted pick-and-place-style motion, then inverse kinematics that drove the same model through an upward tool-space sweep.">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="/fonts/IBMPlexSans-Regular.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/fonts/IBMPlexSerif-Medium.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/src/styles.css">
+  <script type="module" src="/src/site.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-row">
+      <a class="brand" href="/">Cory Tillman</a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      <nav id="site-nav" class="site-nav" aria-label="Primary">
+        <a href="/#projects">Projects</a>
+        <a href="/#experience">Experience</a>
+        <a href="/docs/Cory_Tillman_Resume_2026.pdf">Resume</a>
+        <a href="mailto:coryjtillman@gmail.com">Contact</a>
+      </nav>
+    </div>
+  </header>
+  
+  <main id="main" class="case">
+    <div class="wrap">
+      <p class="crumb"><a href="/#projects">Projects</a> <span>/</span> 03</p>
+      <header class="case-hero">
+        <p class="eyebrow"><span>03</span> Academic</p>
+        <h1>SCARA Robot Kinematics</h1>
+        <p class="dek">A four-degree-of-freedom SCARA modeled in MATLAB: forward kinematics for a scripted pick-and-place-style motion, then inverse kinematics that drove the same model through an upward tool-space sweep.</p>
+        <p class="case-meta">Tennessee Technological University · ME 4140 Intro to Robotics · Fall 2018</p>
+        <div class="hero-actions">
+          <a class="button" href="/docs/03-scara-robot.pdf">Download PDF</a>
+          <a class="button button-ghost" href="/#projects">All projects</a>
+        </div>
+      </header>
+
+      <figure class="case-lead">
+        <button type="button" class="shot-button" data-gallery-index="0" aria-label="Open lead image">
+          <img src="/images/scara/01-home.webp" alt="SCARA home pose">
+        </button>
+        <figcaption>Home pose. 2018 MATLAB forward-kinematics routine, re-run in GNU Octave in 2026.</figcaption>
+      </figure>
+
+      <div class="case-layout">
+        <div class="case-copy">
+          
+      <section class="prose-block">
+        <h2>Problem</h2>
+        <p>The course project was to model a robot manipulator in MATLAB and animate its motion, first with forward kinematics and then with inverse kinematics. I chose a SCARA because I could visualize how the parts move, and because I liked the shape — the contour lines reminded me of a classic car. The version I used has a base with an extending shaft, a swinging arm attached to that shaft, and a rotating head with an extending tool. Those four joints give the machine four degrees of freedom.</p>
+      </section>
+      <section class="prose-block">
+        <h2>Constraints and requirements</h2>
+        <p>Neither report includes a formal requirements list. The forward-kinematics stage called for a Denavit–Hartenberg (D-H) table, a static pose, and a task animation. The inverse-kinematics stage called for solving the joint variables, reusing that code, finding the usable tool-space limits, and demonstrating a sweep along a tool-space path.</p>
+      </section>
+      <section class="prose-block">
+        <h2>My role</h2>
+        <p>This was a solo MATLAB project. I chose the SCARA, found a model I preferred on GrabCAD, converted the parts to STL files, wrote the forward- and inverse-kinematics programs, and prepared both reports. The geometry itself came from the GrabCAD model; the kinematic model, MATLAB animation, and write-ups are mine. I figured the kinematics out myself, then spent the rest of the project helping several classmates with their MATLAB.</p>
+      </section>
+      <section class="prose-block">
+        <h2>Design and engineering work</h2>
+        <p>I converted the GrabCAD files to STL and loaded Base, Shaft, Arm, Head, and Tool into MATLAB with stlread. After patching the raw files, dimensioning the parts, and completing a D-H table, I rotated and offset each link so the assembly sat at the origin in the right orientation. I then programmed the forward kinematics for a static pose, using link lengths a2 = 30 and a3 = 28 in the model’s units, with joint variables d1 (shaft extension), θ2 (arm rotation), θ3 (head rotation), and d4 (tool extension). The scripted task first rotates the arm and the head 90 degrees. Next, the tool extends down and picks up an object. Then the tool retracts while the shaft extends up. The head then swings 180 degrees while the arm swings 90 degrees. Finally, the tool extends down and releases the object.</p><p>Inverse kinematics was the harder part: I wanted the arm to follow a tool-space path I specified, not just a scripted sequence of joint moves. I solved generically for those joint variables, then reused and tightened the forward-kinematics code so a desired tool pose could drive the same visualization. I found the tool-space limits by trial and error and used a few if statements so the shaft and tool would work together, including out-of-bounds stops if the tool went past px &gt; 57 or pz &lt; −5. I built a 121-point tool-space matrix (the script steps x from 20 to 50 and y from −40 to 20, with a z sweep starting at −5) and looped through it to get the upward sweep working the way I wanted.</p>
+      </section>
+      <section class="prose-block">
+        <h2>Results</h2>
+        <p>The MATLAB model animates all four degrees of freedom. Forward kinematics produces the pick-up, relocate, and release sequence described above. Inverse kinematics, the harder of the two stages, takes a tool-space path and computes the joint motion that carries the tool along an upward sweep, using the same STL visualization. After my own model was working, I spent the rest of the project helping several classmates with their MATLAB.</p><p>The figures on this page are the 2018 MATLAB routines re-run in GNU Octave in 2026, with the geometry and math unchanged. The forward-kinematics report is dated November 9, 2018; the inverse-kinematics report is dated December 7, 2018.</p>
+      </section>
+        </div>
+        <aside class="case-aside">
+          <p class="kicker">Skills and tools</p>
+          <ul class="tags"><li>SCARA kinematic modeling</li><li>Denavit–Hartenberg frames</li><li>Forward and inverse kinematics</li><li>MATLAB</li><li>Tool-space path generation</li><li>Workspace-limit handling</li><li>STL animation</li></ul>
+          <a class="button button-block" href="/docs/03-scara-robot.pdf">Download case study PDF</a>
+        </aside>
+      </div>
+
+      <section class="gallery-block">
+        <div class="section-head">
+          <div>
+            <p class="kicker">Gallery</p>
+            <h2>Renders, drawings, and photos</h2>
+          </div>
+          <p class="section-note">Select an image to open it larger.</p>
+        </div>
+        <div class="gallery" data-gallery>
+          
+      <figure class="shot">
+        <button type="button" class="shot-button" data-gallery-index="0" aria-label="Open image: Home pose. 2018 MATLAB forward-kinematics routine, re-run in GNU Octave in 2026.">
+          <img src="/images/scara/01-home.webp" alt="SCARA home pose" loading="lazy">
+        </button>
+        <figcaption>Home pose. 2018 MATLAB forward-kinematics routine, re-run in GNU Octave in 2026.</figcaption>
+      </figure>
+      <figure class="shot">
+        <button type="button" class="shot-button" data-gallery-index="1" aria-label="Open image: Arm and head rotated 90 degrees. Same 2026 Octave recreation.">
+          <img src="/images/scara/02-folded.webp" alt="SCARA after the arm and head rotate 90 degrees" loading="lazy">
+        </button>
+        <figcaption>Arm and head rotated 90 degrees. Same 2026 Octave recreation.</figcaption>
+      </figure>
+      <figure class="shot">
+        <button type="button" class="shot-button" data-gallery-index="2" aria-label="Open image: End of the pick-and-place task, with the shaft raised.">
+          <img src="/images/scara/03-end.webp" alt="SCARA at the end of the pick-and-place task" loading="lazy">
+        </button>
+        <figcaption>End of the pick-and-place task, with the shaft raised.</figcaption>
+      </figure>
+      <figure class="shot">
+        <button type="button" class="shot-button" data-gallery-index="3" aria-label="Open image: Start of the 121-point tool-space sweep.">
+          <img src="/images/scara/04-ik-start.webp" alt="Start of the inverse-kinematics tool-space sweep" loading="lazy">
+        </button>
+        <figcaption>Start of the 121-point tool-space sweep.</figcaption>
+      </figure>
+      <figure class="shot">
+        <button type="button" class="shot-button" data-gallery-index="4" aria-label="Open image: End of the 121-point tool-space sweep.">
+          <img src="/images/scara/05-ik-end.webp" alt="End of the inverse-kinematics tool-space sweep" loading="lazy">
+        </button>
+        <figcaption>End of the 121-point tool-space sweep.</figcaption>
+      </figure>
+        </div>
+      </section>
+
+      <nav class="pager" aria-label="Project navigation">
+        <a href="/work/rc-catapult/index.html"><span>Previous</span>Remote-Control Catapult</a>
+        <a class="next" href="/work/thermal-shade-study/index.html"><span>Next</span>Thermal Shade Study</a>
+      </nav>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap footer-row">
+      <p>Cory Tillman · Mechanical Design Engineer</p>
+      <p>
+        <a href="mailto:coryjtillman@gmail.com">coryjtillman@gmail.com</a>
+        · <a href="tel:+19312529384">931-252-9384</a>
+        · <a href="https://www.linkedin.com/in/cory-tillman-78937b101">LinkedIn</a>
+      </p>
+    </div>
+  </footer>
+  <div class="lightbox" hidden>
+    <div class="lightbox-bar">
+      <p class="lightbox-caption"></p>
+      <button type="button" class="lightbox-close">Close</button>
+    </div>
+    <button type="button" class="lightbox-nav prev" aria-label="Previous image">‹</button>
+    <img class="lightbox-image" alt="">
+    <button type="button" class="lightbox-nav next" aria-label="Next image">›</button>
+  </div>
+</body>
+</html>
