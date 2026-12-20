@@ -54,7 +54,6 @@ function layout({ title, description, path, body }) {
       <p>${esc(site.name)} · ${esc(site.role)}</p>
       <p>
         <a href="mailto:${esc(site.email)}">${esc(site.email)}</a>
-        · <a href="${esc(site.phoneHref)}">${esc(site.phone)}</a>
         · <a href="${esc(site.linkedin)}">LinkedIn</a>
       </p>
     </div>
@@ -145,7 +144,6 @@ function homePage() {
         <aside class="contact-card" aria-label="Contact">
           <p class="kicker">Contact</p>
           <a href="mailto:${esc(site.email)}">${esc(site.email)}</a>
-          <a href="${esc(site.phoneHref)}">${esc(site.phone)}</a>
           <a href="${esc(site.linkedin)}">linkedin.com/in/cory-tillman-78937b101</a>
           <p class="contact-note">U.S. citizen · Denver, CO</p>
         </aside>

@@ -3,8 +3,6 @@ export const site = {
   role: "Mechanical Design Engineer",
   location: "Denver, CO · Relocating to Greater Nashville, TN",
   email: "coryjtillman@gmail.com",
-  phone: "931-252-9384",
-  phoneHref: "tel:+19312529384",
   linkedin: "https://www.linkedin.com/in/cory-tillman-78937b101",
   resume: "/docs/Cory_Tillman_Resume_2026.pdf",
   intro:
